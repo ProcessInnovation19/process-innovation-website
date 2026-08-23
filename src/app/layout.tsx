@@ -89,25 +89,6 @@ export default function RootLayout({
         </noscript>
       </head>
       <body className="min-h-screen antialiased">
-        <div
-          id="hud-boot"
-          className="hud-boot"
-          role="status"
-          aria-live="polite"
-          aria-busy="true"
-          aria-label="Caricamento interfaccia di sistema"
-        >
-          <div className="hud-boot__field" aria-hidden="true">
-            <span className="hud-boot__ring" />
-            <span className="hud-boot__ring hud-boot__ring--delayed" />
-            <span className="hud-boot__scan" />
-          </div>
-          <div className="hud-boot__caption">
-            <p className="hud-boot__kicker">Avvio sistema</p>
-            <p className="hud-boot__title">{site.name}</p>
-          </div>
-        </div>
-
         <a
           href="#contenuto"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:bg-hud-accent focus:px-4 focus:py-2 focus:text-sm focus:text-hud-on-accent"
