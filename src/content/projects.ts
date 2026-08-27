@@ -8,20 +8,35 @@
  * nessun prezzo di progetto. L'AI è ausilio, non sostituto del giudizio.
  */
 
+export type ProjectVisual = {
+  code: string;
+  label: string;
+  caption: string;
+  /** assente = placeholder HUD, sostituibile senza toccare il layout */
+  src?: string;
+};
+
 export const projectsHero = {
   title: "Progettare non è generare. È decidere cosa merita di esistere.",
   intro:
     "Oggi chiunque può produrre una prima versione di qualcosa. Pochi sanno dire se quella versione regge al lavoro reale: processi, costi, integrazioni, manutenzione nel tempo. Noi partiamo da lì. Sviluppiamo solo dopo aver verificato che il progetto sia sostenibile a trecentosessanta gradi.",
+  visual: {
+    code: "IMG.01",
+    label: "Giudizio",
+    caption: "L'AI accelera chi sa già leggere il problema. Non è il progetto.",
+    src: "/visuals/page-ai-segnali.png",
+  } satisfies ProjectVisual,
 } as const;
 
 export const craftArgument = {
   title: "Lo strumento non sostituisce il mestiere.",
-  paragraphs: [
-    "L'intelligenza artificiale ha abbassato la soglia per iniziare: un'interfaccia, un'automazione, una prima versione di un processo. Ha anche creato l'illusione che iniziare e consegnare siano la stessa cosa.",
-    "Imbiancare una stanza da soli è possibile. Si copre, si procede, e poi emergono i bordi, le colature, il tempo che si credeva risparmiato, il lavoro da rifare. Un professionista non porta solo il rullo: porta preparazione, gli strumenti giusti e la capacità di vedere prima ciò che dopo diventa un problema.",
-    "Con un progetto digitale o infrastrutturale accade lo stesso. L'AI, in mano a chi conosce il dominio, accelera analisi, verifiche, prototipi. Da sola produce risultati plausibili, che ancora non sanno se reggono al modo in cui l'azienda lavora davvero.",
-    "Avere solo lo strumento è come presentarsi a una gara con un'auto di serie contro una preparata: la cilindrata c'è; manca setup, lettura delle condizioni, giudizio su quando non spingere.",
-  ],
+  intro:
+    "L'AI ha abbassato la soglia per iniziare, non quella della responsabilità. Imbiancare da soli è possibile: si copre, poi emergono i bordi. Lo stesso vale per un progetto: lo strumento accelera chi conosce il mestiere; da solo produce qualcosa di plausibile, non di sostenibile.",
+  visual: {
+    code: "IMG.02",
+    label: "Mestiere",
+    caption: "Illustrazione — strumento e mestiere. Sostituibile senza cambiare il layout.",
+  } satisfies ProjectVisual,
   generate: {
     code: "FLOW.G",
     label: "Generare",
@@ -40,6 +55,11 @@ export const projectMethod = {
   title: "Non eseguiamo una lista. Verifichiamo se quella lista ha senso.",
   intro:
     "Ci dedichiamo a capire cosa serve sviluppare — e, a trecentosessanta gradi, se il progetto regge. Non ci limitiamo a fare ciò che viene detto.",
+  visual: {
+    code: "IMG.03",
+    label: "Metodo",
+    caption: "Illustrazione — il metodo di progetto. Sostituibile senza cambiare il layout.",
+  } satisfies ProjectVisual,
   steps: [
     {
       id: "processo",
@@ -78,37 +98,94 @@ export const projectMethod = {
   ],
 } as const;
 
-export const whyChooseUs = [
-  {
-    id: "verifica",
-    code: "WHY.01",
-    title: "Prima se va fatto",
-    description:
-      "Non ci limitiamo a fare ciò che viene chiesto. Prima capiamo se va fatto, con quale perimetro, e a quale costo reale nel tempo.",
+/**
+ * Il valore, reso come filtro di verifica: la richiesta attraversa tre
+ * cancelli e può uscire in due modi. Anche il "no" è un risultato pagato.
+ */
+export const projectValue = {
+  title: "Sceglierci significa rispondere anche di ciò che non va costruito.",
+  intro:
+    "Non eseguiamo un capitolato. Verifichiamo perimetro, sostenibilità e se il progetto può vivere nel tempo — anche quando la risposta è non farlo.",
+  visual: {
+    code: "IMG.04",
+    label: "Valore",
+    caption: "Illustrazione — perché sceglierci. Sostituibile senza cambiare il layout.",
+  } satisfies ProjectVisual,
+  input: {
+    id: "richiesta",
+    label: "La vostra richiesta",
+    note: "Un'idea, un capitolato, un processo che non regge più.",
   },
-  {
-    id: "processo",
-    code: "WHY.02",
-    title: "Il processo, non il catalogo",
-    description: "Partiamo dal modo in cui lavorate, non da un elenco di tecnologie da vendere.",
+  gates: [
+    {
+      id: "perimetro",
+      code: "VER.01",
+      title: "Va fatto?",
+      description:
+        "Non ci limitiamo a fare ciò che viene chiesto. Prima capiamo se va fatto, con quale perimetro, e a quale costo reale nel tempo.",
+    },
+    {
+      id: "processo",
+      code: "VER.02",
+      title: "Regge al lavoro reale?",
+      description:
+        "Partiamo dal modo in cui lavorate, non da un elenco di tecnologie da vendere.",
+    },
+    {
+      id: "vita",
+      code: "VER.03",
+      title: "Può vivere nel tempo?",
+      description:
+        "Un progetto dialoga con l'infrastruttura. Se serve, può entrare sotto Assistenza & Prevenzione invece di restare un oggetto a sé.",
+    },
+  ],
+  outcomes: {
+    build: {
+      id: "si",
+      code: "ESITO.A",
+      title: "Si costruisce",
+      description: "Solo ciò che ha superato la verifica: perimetro chiaro, scelte esplicite.",
+    },
+    stop: {
+      id: "no",
+      code: "ESITO.B",
+      title: "Non si costruisce",
+      description:
+        "Ve lo diciamo prima, con il perché e le alternative. Anche questo è il lavoro per cui ci scegliete.",
+    },
   },
-  {
-    id: "continuita",
-    code: "WHY.03",
-    title: "Poi deve poter vivere",
-    description:
-      "Un progetto dialoga con l'infrastruttura. Se serve, può entrare sotto Assistenza & Prevenzione invece di restare un oggetto a sé.",
-  },
-  {
-    id: "giudizio",
-    code: "WHY.04",
-    title: "L'AI è un ausilio",
-    description:
-      "Accelera chi sa già leggere il problema. Non è il progetto, e non sostituisce il giudizio su ciò che regge.",
-  },
-] as const;
+  aiNote:
+    "In ogni passaggio l'AI è un ausilio: accelera chi sa già leggere il problema. Non è il progetto, e non sostituisce il giudizio su ciò che regge.",
+} as const;
 
+/**
+ * Confine di posizionamento, reso come contrasto: la linea retta
+ * capitolato→codice contro il nostro punto nel mezzo.
+ */
 export const projectBoundary = {
   title: "Non siamo una fabbrica di software.",
-  body: "Process & Innovation non traduce un capitolato in codice e basta. Stiamo nel mezzo: processo, infrastruttura, sviluppo. Se viene chiesto di «fare quello che è stato detto» senza verificare se regge, il lavoro vero è quella verifica — anche quando la risposta è non farlo, o farlo in un altro modo.",
+  intro:
+    "Process & Innovation non traduce un capitolato in codice e basta. Stiamo nel mezzo: processo, infrastruttura, sviluppo. Se viene chiesto di «fare quello che è stato detto» senza verificare se regge, il lavoro vero è quella verifica — anche quando la risposta è non farlo, o farlo in un altro modo.",
+  visual: {
+    code: "IMG.05",
+    label: "Confine",
+    caption: "Illustrazione — non una fabbrica di software. Sostituibile senza cambiare il layout.",
+  } satisfies ProjectVisual,
+  factory: {
+    code: "POS.A",
+    label: "La fabbrica di software",
+    steps: ["Capitolato", "Codice", "Consegna"],
+    note: "Esegue quello che è stato detto. Se regge al lavoro reale, non lo sa nessuno.",
+  },
+  middle: {
+    code: "POS.B",
+    label: "Dove stiamo noi",
+    hub: "Process & Innovation",
+    pillars: [
+      { id: "processo", label: "Processo", note: "come lavorate davvero" },
+      { id: "infrastruttura", label: "Infrastruttura", note: "dove il progetto vive" },
+      { id: "sviluppo", label: "Sviluppo", note: "solo ciò che regge" },
+    ],
+    note: "Il progetto nasce dal processo e resta collegato all'infrastruttura che lo farà vivere.",
+  },
 } as const;

@@ -7,7 +7,7 @@ Mappa sezioni del sito. La copy/architettura canonica resta nei docs numerati (`
 | Route | Vista | Blocchi | Source docs |
 |-------|-------|---------|-------------|
 | `/` — **home = mappa** | `BriefingMap` | payoff (`site.tagline`) + briefing delle cinque sezioni; all'apertura velo di boot in `layout.tsx` | `docs/05`, `docs/06` |
-| `/progetti-e-sviluppo` | `ProjectsView` | mestiere (generare vs progettare), metodo, perché sceglierci, confine, ContactCta | `docs/00`, `docs/05` |
+| `/progetti-e-sviluppo` | `ProjectsView` | ogni blocco: titolo + descrizione + immagine a destra + infografica HUD dedicata sotto (SEC.12 due flussi contrapposti; SEC.13 catena in 5 passi; SEC.14 filtro richiesta → 3 verifiche → 2 esiti; SEC.15 fabbrica-di-software vs hub processo/infrastruttura/sviluppo); placeholder sostituibili in `projects.ts` `visual.src` | `docs/00`, `docs/05` |
 | `/assistenza-e-prevenzione` | `AepView` | ModelComparison, WhatWeManage, HowItWorks, **Presidio**, Levels (rete), Outcomes, HardwareModes, ContactCta | `docs/02`, `docs/03`, `docs/05` |
 | `/soluzioni-e-partner` | `PartnersView` | quadro soluzioni, EndpointSecurity, AiSupervision, Connectivity, ContactCta | `docs/04`, `docs/99` |
 | `/identita-e-mission` | `CompanyView` | mission, identità, risultati percepiti, nota di ambito, Company, ContactCta | `docs/00`, `docs/01`, `docs/05` |
@@ -50,6 +50,7 @@ I codici `SEC.xx` sono **identificatori stabili di sezione**, non un indice prog
 | `SEC.12` | Progetti — strumento e mestiere |
 | `SEC.13` | Progetti — metodo |
 | `SEC.14` | Progetti — perché sceglierci |
+| `SEC.15` | Progetti — confine |
 | `CTA` | Blocco Analisi & Contatti |
 
 ## Vincoli di contenuto per sezione

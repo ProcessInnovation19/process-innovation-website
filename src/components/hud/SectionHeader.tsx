@@ -10,6 +10,8 @@ type SectionHeaderProps = {
   eyebrow?: string;
   title: ReactNode;
   intro?: ReactNode;
+  /** riquadro a destra di titolo e descrizione (es. immagine di sezione) */
+  aside?: ReactNode;
   align?: "start" | "center";
   className?: string;
 };
@@ -20,15 +22,16 @@ export function SectionHeader({
   eyebrow,
   title,
   intro,
+  aside,
   align = "start",
   className,
 }: SectionHeaderProps) {
-  return (
+  const heading = (
     <Reveal
       className={cn(
         "flex flex-col gap-4",
         align === "center" && "items-center text-center",
-        className,
+        !aside && className,
       )}
     >
       {(code || eyebrow) && (
@@ -49,5 +52,21 @@ export function SectionHeader({
         <p className="max-w-2xl text-pretty text-base leading-relaxed text-hud-text-dim">{intro}</p>
       ) : null}
     </Reveal>
+  );
+
+  if (!aside) return heading;
+
+  return (
+    <div
+      className={cn(
+        "grid gap-8 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-end",
+        className,
+      )}
+    >
+      {heading}
+      <Reveal variant="slide-right" delay={120}>
+        {aside}
+      </Reveal>
+    </div>
   );
 }
