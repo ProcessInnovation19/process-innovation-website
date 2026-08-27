@@ -1690,7 +1690,14 @@ html:is(.is-scrolling, .is-depth-moving, .is-modal-open, .is-booting) .map-ambie
 .hud-connections {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  /*
+   * Deve stare sopra `.hud-panel` (z-index 1). Durante il reveal i pannelli
+   * hanno ancora `transform`, quindi un contesto di stacking a 0: le linee
+   * a z-index 1 si vedono. A transizione finita `transform: none` e il
+   * pannello copre il tratto — le linee «passano e spariscono dietro».
+   * Restano sotto le etichette/dettaglio della mappa (z-index 5).
+   */
+  z-index: 4;
   pointer-events: none;
   overflow: hidden;
   /* overlay sull'intera griglia: senza area occuperebbe la prima riga

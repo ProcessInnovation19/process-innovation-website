@@ -2,6 +2,7 @@
 
 | Date | Change |
 |------|--------|
+| 2026-08-27 | Linee SVG di connessione tenute sopra i pannelli (`hud-connections` z-index 4): dopo il reveal non spariscono più dietro. Sulla mappa etichette e dettaglio restano sopra il tratto (z-index 5). |
 | 2026-08-27 | Progetti & Sviluppo: infografica HUD dedicata in ogni sezione — SEC.14 riscritta come filtro (richiesta → 3 verifiche → esiti «si costruisce» / «non si costruisce», nota AI), SEC.15 come contrasto fabbrica-di-software vs hub processo/infrastruttura/sviluppo. Contenuti in `projects.ts` (`projectValue.gates/outcomes`, `projectBoundary.factory/middle`); rimosso `whyChooseUs` (rifuso nei cancelli). |
 | 2026-08-27 | Ordine mappa: Progetti → A&P → Soluzioni → Identità & Mission → Analisi & Contatti. Il canale pubblico è «inizia con noi», non i ticket. |
 | 2026-08-22 | Fluidità HUD: variabili di profondità confinate ai layer che le usano, inseguimento puntatore più breve, derive autonome in pausa durante interazione e finestre, misure SVG riunite/deduplicate, reveal avviato dopo decode; cache WebP a 7 giorni, varianti mobile 384/480 e `sizes` corretti per il logo. Reveal portato a 440 ms con fascio che esce nel bordo basso; diagonali dei pannelli rese leggibili. |

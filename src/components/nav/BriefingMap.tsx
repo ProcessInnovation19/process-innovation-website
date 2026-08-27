@@ -208,18 +208,18 @@ export function BriefingMap() {
           {/* riquadro visivo — dopo le voci su mobile, a sinistra su desktop.
            * L'animazione sta solo sull'immagine: se avvolge tutta la colonna
            * diventa uno stacking context e le linee SVG spariscono sotto.
-           * Etichette z-2, SVG z-1, foto z-auto → tratto dietro 01.IMG / label,
+           * Etichette z-5, SVG z-4, foto z-auto → tratto dietro 01.IMG / label,
            * davanti alla foto. */}
           <div
             key={`visual-${selected}`}
             className="flex flex-col gap-3 lg:order-1"
           >
             <div className="flex items-center gap-2.5">
-              <ConnectionNode id="map-visual" className="relative z-[2]" />
-              <SystemLabel tone="active" className="relative z-[2] bg-hud-bg px-0.5 tabular-nums">
+              <ConnectionNode id="map-visual" className="relative z-[5]" />
+              <SystemLabel tone="active" className="relative z-[5] bg-hud-bg px-0.5 tabular-nums">
                 {section.code}.IMG
               </SystemLabel>
-              <SystemLabel className="relative z-[2] ml-auto bg-hud-bg px-0.5">
+              <SystemLabel className="relative z-[5] ml-auto bg-hud-bg px-0.5">
                 {section.visual.label}
               </SystemLabel>
             </div>
@@ -240,7 +240,7 @@ export function BriefingMap() {
           {/* dettaglio della voce */}
           <div
             key={`detail-${selected}`}
-            className="brief-panel-right relative z-[2] flex lg:order-3 lg:h-full"
+            className="brief-panel-right relative z-[5] flex lg:order-3 lg:h-full"
           >
             <article
               id={PANEL_ID}
