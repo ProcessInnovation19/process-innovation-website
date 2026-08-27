@@ -73,22 +73,24 @@ Implementare nell'ordine:
 3. Quattro risultati: continuità, controllo, sicurezza, prevedibilità
 4. Come funziona A&P
 5. Due modalità hardware
-6. Cosa gestiamo
-7. AI supervision
-8. Sicurezza endpoint
-9. Voxloud / comunicazioni e connettività
-10. Process & Innovation
-11. CTA contatti
+6. Cosa gestiamo (dentro A&P)
+7. Livelli di presidio tecnico (dentro A&P)
+8. AI supervision
+9. Sicurezza endpoint
+10. Voxloud / comunicazioni e connettività
+11. Progetti & Sviluppo
+12. Identità & Mission
+13. CTA Analisi & Contatti
 
 ## Fase 5 — Pagine / approfondimenti
 
 Separare o predisporre routing per:
 
-- A&P
-- Cosa gestiamo
+- Progetti & Sviluppo
+- A&P (con moduli gestiti e presidio)
 - Soluzioni & Partner
-- Chi siamo / Process & Innovation
-- Contatti
+- Identità & Mission
+- Analisi & Contatti
 
 La prima build può riutilizzare sezioni della homepage senza duplicare contenuto.
 

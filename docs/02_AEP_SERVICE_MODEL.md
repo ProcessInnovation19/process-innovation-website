@@ -28,7 +28,25 @@ Il modello attuale prevede quattro livelli crescenti. I nomi attualmente utilizz
 
 La progressione va da una gestione essenziale per ambienti semplici fino a una gestione più avanzata con maggiore segmentazione, sicurezza, monitoraggio, backup e ridondanza.
 
-I prezzi del listino contrattuale non vanno pubblicati automaticamente sul sito: la scelta di mostrare o meno prezzi e condizioni commerciali è ancora aperta.
+I prezzi del listino contrattuale dei **piani di gestione rete** (Start, Business Basic, Secure Business+, Network Control) non vanno pubblicati automaticamente sul sito: quella scelta resta aperta.
+
+## Livelli di presidio tecnico
+
+Asse distinto dai livelli di gestione rete. Il presidio regola **priorità, tempi di presa in carico e disponibilità del team**, non la profondità del controllo sull'infrastruttura.
+
+Fonte pubblica autorizzata dal committente: tabella «I livelli di presidio tecnico». Orari di operatività lunedì–venerdì 09:00–18:00, esclusi festivi. I tempi sono in ore lavorative. **Presa in carico** = valutazione iniziale, classificazione e pianificazione; non è la risoluzione.
+
+| Livello | Nome | Canone | Presa in carico | Priorità |
+|---------|------|--------|-----------------|----------|
+| 0 | Assistenza su richiesta | 0 €/mese | nessun tempo garantito | nessuna |
+| 1 | Presidio Base | 100 €/mese | 72 ore lavorative | base |
+| 2 | Presidio Operativo | 250 €/mese | 48 ore lavorative | media |
+| 3 | Presidio Prioritario | 600 €/mese | 24 ore lavorative | alta |
+| 4 | Presidio Dedicato | 1.350 €/mese | 4 ore lavorative | massima |
+
+Tariffa attività ordinaria: 75 €/ora in orario di operatività, per tutti i livelli. Le tariffe degli interventi prioritari fuori programmazione variano per livello e fascia oraria: non inventarle se non sono in tabella.
+
+Sul sito i due assi devono restare leggibili come domande diverse: *quanto controliamo* (gestione rete) e *con quale priorità prendiamo in carico* (presidio).
 
 ## Due modalità per l'hardware
 

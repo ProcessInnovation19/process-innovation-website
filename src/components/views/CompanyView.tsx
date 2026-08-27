@@ -5,13 +5,13 @@ import { ContactCtaSection } from "@/components/sections/ContactCtaSection";
 import { scopeNote } from "@/content/capabilities";
 import { company, perceivedOutcomes } from "@/content/company";
 
-/** Contenuto della sezione «Process & Innovation». */
+/** Contenuto della sezione «Identità & Mission». */
 export function CompanyView({ inWindow = false }: { inWindow?: boolean }) {
   return (
     <>
       <PageHero
         code="04"
-        eyebrow="Process & Innovation"
+        eyebrow="Identità & Mission"
         title={company.title}
         intro={company.body}
         dense={inWindow}
@@ -29,9 +29,9 @@ export function CompanyView({ inWindow = false }: { inWindow?: boolean }) {
       <Section space="tight" divider>
         <SectionHeader
           code="SEC.00"
-          eyebrow="Identità"
+          eyebrow="Mission"
           title="Referente unico della gestione tecnologica quotidiana."
-          intro={company.identity}
+          intro={company.mission}
         />
 
         <Reveal delay={120} className="mt-10">

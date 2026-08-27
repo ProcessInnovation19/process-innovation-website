@@ -7,11 +7,13 @@ Questo documento definisce la prima architettura informativa. I testi sono **cop
 Per la prima versione è sufficiente una struttura compatta:
 
 - **Home**
-- **Assistenza & Prevenzione**
-- **Cosa gestiamo**
+- **Progetti & Sviluppo**
+- **Assistenza & Prevenzione** — include i moduli di «Cosa gestiamo» e i livelli di presidio tecnico
 - **Soluzioni & Partner**
-- **Process & Innovation**
-- **Contatti**
+- **Identità & Mission** — voce di mappa; il brand resta Process & Innovation
+- **Analisi & Contatti** — «inizia con noi»: prima analisi, non il canale ticket di chi è già in presidio
+
+«Cosa gestiamo» non è una voce di navigazione autonoma: è il pannello dei moduli dentro Assistenza & Prevenzione. Chi è già sotto gestione apre i ticket sul canale operativo concordato, non da questa voce.
 
 Le sezioni possono vivere inizialmente anche in una single-page molto strutturata, purché il routing/component design consenta di separarle in seguito.
 
@@ -32,7 +34,7 @@ Rete, PC, server, backup, sicurezza e servizi digitali sotto una gestione contin
 ### CTA
 
 - **Scopri Assistenza & Prevenzione**
-- **Parliamo della tua infrastruttura**
+- **Parliamo della tua infrastruttura** (va a Analisi & Contatti)
 
 ## Blocco concettuale — il problema del modello a guasto
 
@@ -82,7 +84,34 @@ Mostrare i quattro livelli attuali come progressione di profondità del controll
 - Secure Business+
 - Network Control
 
-Non mostrare automaticamente i prezzi nella prima versione. La UX deve consentire in futuro di aggiungerli o sostituire i livelli con una configurazione guidata.
+I prezzi dei piani di gestione rete restano fuori dalla prima versione pubblica, salvo decisione commerciale successiva.
+
+## Presidio tecnico
+
+Blocco distinto dai livelli di gestione rete. I livelli di rete dicono **quanto è profondo il controllo** sull'infrastruttura; il presidio dice **con quale priorità viene presa in carico una richiesta**.
+
+Titolo:
+
+**Cinque livelli di presidio. Il canone compra priorità e conoscenza, non la risoluzione al minuto.**
+
+Testo di apertura:
+
+Il presidio mantiene nel tempo la conoscenza dell'ambiente, la disponibilità del team e la priorità di gestione. Gli orari di operatività sono lunedì–venerdì, 09:00–18:00, esclusi i festivi. I tempi si calcolano in ore lavorative. Una richiesta arrivata nel weekend o in un giorno festivo si considera ricevuta all'inizio del primo giorno lavorativo successivo.
+
+Chiarire sempre che **presa in carico non è risoluzione**: è la valutazione iniziale, la classificazione del ticket e la pianificazione della gestione.
+
+Mostrare i cinque livelli, con canone mensile, tempo di presa in carico, priorità e note operative. Fonte: tabella ufficiale «I livelli di presidio tecnico» fornita dal committente.
+
+- **Livello 0 — Assistenza su richiesta** — 0 €/mese. Nessun tempo garantito. Nessuna priorità. Intervento solo su accettazione. Nessun presidio attivo; gestione in base alla disponibilità; pianificazione non prioritaria; interventi in orario di operatività.
+- **Livello 1 — Presidio Base** — 100 €/mese. Presa in carico entro 72 ore lavorative. Priorità base. Intervento prioritario richiedibile in base alla disponibilità, in orario di operatività.
+- **Livello 2 — Presidio Operativo** — 250 €/mese. Entro 48 ore lavorative. Priorità media. Priorità sulle attività ordinarie; referente stabile; possibile intervento extra-orario in base alla disponibilità.
+- **Livello 3 — Presidio Prioritario** — 600 €/mese. Entro 24 ore lavorative. Priorità alta. Referente stabile con backup; accesso prioritario anche extra-orario e nel weekend, in base alla disponibilità.
+- **Livello 4 — Presidio Dedicato** — 1.350 €/mese. Entro 4 ore lavorative. Priorità massima. Risorsa dedicata e team di supporto; canale dedicato; interventi prioritari sempre disponibili (anche extra-orario) rispetto alla programmazione ordinaria.
+
+Note di chiusura da pubblicare:
+
+- tariffa attività ordinaria: **75 €/ora** per tutti i livelli, per attività svolte in orario di operatività;
+- gli interventi prioritari (richieste fuori programmazione ordinaria) comportano una riorganizzazione del team; le tariffe variano in funzione del livello e della fascia oraria (orario di operatività oppure notturni/weekend) e si definiscono in proposta, senza inventare importi non presenti in tabella.
 
 ---
 
@@ -122,7 +151,7 @@ Nota terminologica pubblica: usare “Hardware Integrativo A&P”, “hardware i
 
 # COSA GESTIAMO
 
-Questa sezione deve essere visivamente simile a un **pannello di sistema** composto da moduli connessi.
+Questa sezione vive **dentro Assistenza & Prevenzione**, non come voce autonoma della mappa. Deve essere visivamente simile a un **pannello di sistema** composto da moduli connessi.
 
 ## Rete
 
@@ -196,7 +225,69 @@ Messaggio chiave: non stiamo mostrando un catalogo Voxloud; stiamo mostrando com
 
 ---
 
-# PROCESS & INNOVATION
+# PROGETTI & SVILUPPO
+
+## Apertura
+
+**Progettare non è generare. È decidere cosa merita di esistere.**
+
+Oggi chiunque può produrre una prima versione di qualcosa. Pochi sanno dire se quella versione regge al lavoro reale: processi, costi, integrazioni, manutenzione nel tempo. Process & Innovation parte da lì. Sviluppa solo dopo aver verificato che il progetto sia sostenibile a trecentosessanta gradi.
+
+## Il problema — strumento e mestiere
+
+Titolo:
+
+**Lo strumento non sostituisce il mestiere.**
+
+Testo:
+
+L'intelligenza artificiale ha abbassato la soglia per iniziare: un'interfaccia, un'automazione, una prima versione di un processo. Ha anche creato l'illusione che iniziare e consegnare siano la stessa cosa.
+
+Imbiancare una stanza da soli è possibile. Si copre, si procede, e poi emergono i bordi, le colature, il tempo che si credeva risparmiato, il lavoro da rifare. Un professionista non porta solo il rullo: porta preparazione, gli strumenti giusti e la capacità di vedere prima ciò che dopo diventa un problema.
+
+Con un progetto digitale o infrastrutturale accade lo stesso. L'AI, in mano a chi conosce il dominio, accelera analisi, verifiche, prototipi. Da sola produce risultati plausibili, che ancora non sanno se reggono al modo in cui l'azienda lavora davvero.
+
+Avere solo lo strumento è come presentarsi a una gara con un'auto di serie contro una preparata: la cilindrata c'è; manca setup, lettura delle condizioni, giudizio su quando non spingere.
+
+Visual consigliato: due flussi contrapposti, “GENERARE” e “PROGETTARE”.
+
+- Generare: Prompt → Output → Sembra fatto → Ritocchi → Debito. Nota: il risultato è plausibile; non è detto che sia sostenibile.
+- Progettare: Processo → Sostenibilità → Scelte → Sviluppo → Sistema vivibile. Nota: il valore è dire anche cosa non va costruito.
+
+## Cosa facciamo
+
+Titolo:
+
+**Non eseguiamo una lista. Verifichiamo se quella lista ha senso.**
+
+1. **Capire il processo** — come lavorate oggi, dove si inceppa, cosa serve davvero: non cosa è di moda costruire.
+2. **Valutare la sostenibilità** — tecnica, operativa, economica, manutenibilità. Se il progetto non regge a 360°, lo diciamo prima.
+3. **Progettare** — architettura, vincoli, integrazioni con ciò che già c'è. Scelte esplicite, non accumulo di funzioni.
+4. **Sviluppare** — solo ciò che merita di esistere, con l'ambiente reale in mente.
+5. **Consegnare in un sistema** — un progetto ha senso se poi può vivere: gestione, responsabilità, evoluzione. Non un artefatto isolato.
+
+## Perché sceglierci
+
+- Non ci limitiamo a fare ciò che viene chiesto. Prima capiamo se va fatto, con quale perimetro, e a quale costo reale nel tempo.
+- Partiamo dal processo di lavoro, non da un catalogo di tecnologie.
+- Un progetto dialoga con l'infrastruttura: se serve, può entrare sotto Assistenza & Prevenzione invece di restare un oggetto a sé.
+- L'AI è un ausilio di chi sa già leggere il problema. Non è il progetto.
+
+## Confine di posizionamento
+
+Titolo:
+
+**Non siamo una fabbrica di software.**
+
+Process & Innovation non traduce un capitolato in codice e basta. Sta nel mezzo: processo, infrastruttura, sviluppo. Se viene chiesto di «fare quello che è stato detto» senza verificare se regge, il lavoro vero è quella verifica — anche quando la risposta è non farlo, o farlo in un altro modo.
+
+Non promettere stack, tempi di consegna, case study o prezzi di progetto se non sono in documentazione.
+
+---
+
+# IDENTITÀ & MISSION
+
+Voce di mappa. Il brand pubblico resta **Process & Innovation**; questa sezione racconta chi siamo e perché lavoriamo così.
 
 Titolo suggerito:
 
@@ -208,7 +299,16 @@ Process & Innovation unisce gestione IT, infrastruttura e innovazione con un app
 
 ---
 
-# CONTATTI
+# ANALISI & CONTATTI
+
+Voce di mappa a due parole, separate da **&**. Non usare «Assistenza» né «Ticket»: l’assistenza quotidiana di chi è già in presidio ha un canale operativo distinto.
+
+Questa pagina è **Inizia con noi**: il primo confronto su come lavora l’azienda, non l’apertura di un ticket.
+
+Due intenti, entrambi di avvio:
+
+- **analisi A&P** — prima lettura di sedi, rete, dispositivi, servizi e criticità;
+- **progetto** — capire se un intervento di progettazione/sviluppo è sostenibile.
 
 CTA principale:
 
@@ -216,10 +316,11 @@ CTA principale:
 
 Testo:
 
-Partiamo da una breve analisi di sedi, dispositivi, rete, servizi e criticità. Da lì costruiamo un piano A&P coerente con ciò che serve davvero.
+Partiamo da una breve analisi. Da lì costruiamo un percorso — gestione continuativa, un progetto, o entrambi — coerente con ciò che serve davvero. Chi è già cliente e deve segnalare un problema usa il canale di presidio già concordato.
 
 Campi minimi suggeriti:
 
+- tipo di avvio (analisi A&P / progetto e sviluppo / altro);
 - nome e cognome;
 - azienda;
 - email;

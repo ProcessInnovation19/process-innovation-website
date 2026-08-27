@@ -13,9 +13,9 @@ export function CompanySection() {
     <Section id="process-innovation" divider>
       <SectionHeader
         code="SEC.10"
-        eyebrow="Process & Innovation"
+        eyebrow="Identità & Mission"
         title={company.title}
-        intro={company.body}
+        intro={company.identity}
       />
 
       <ConnectionField edges={EDGES} className="mt-12 flex flex-col gap-10">

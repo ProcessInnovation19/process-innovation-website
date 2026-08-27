@@ -9,7 +9,7 @@ export function ContactCtaSection() {
           <CornerMarks />
           <div className="hud-panel__head">
             <SystemLabel tone="active">{contact.code}</SystemLabel>
-            <SystemLabel>Prima analisi</SystemLabel>
+            <SystemLabel>Inizia con noi</SystemLabel>
           </div>
 
           <div className="flex flex-col gap-6 p-6 md:flex-row md:items-end md:justify-between md:p-10">
@@ -22,8 +22,8 @@ export function ContactCtaSection() {
               </p>
             </div>
 
-            <CtaButton href="/contatti" className="flex-none">
-              Apri il modulo di contatto
+            <CtaButton href="/analisi-e-contatti" className="flex-none">
+              Inizia con noi
             </CtaButton>
           </div>
         </div>

@@ -12,7 +12,7 @@ Non duplicare qui l’intera storia. Aggiungi sotto solo note di sessione operat
 
 | Date | Note |
 |------|------|
-| 2026-08-15 | Bootstrap **PI Foundry**. Conservata rule legacy `.cursor/rules/project.mdc`. Spec prodotto resta in `docs/00`–`99`. |
+| 2026-08-27 | **Identità & Mission** al posto di Process & Innovation come voce di mappa (il brand resta nei testi). **Analisi & Contatti** al posto di Ticket & Contatti: pagina di avvio, non canale ticket. Ordine: Progetti, A&P, Soluzioni, Identità, Analisi. |
 | 2026-08-15 | Aggiunti `GOAL.md`, `PROGRESS.md`, `brand/` (logo .ai/png + token `#30549C` / `#3CA8E4`). Aggiornati CLAUDE/AGENTS/rules. |
 | 2026-08-15 | Stack: **Next.js 16 App Router + React 19 + TypeScript strict + Tailwind v4**. Motion con CSS + `IntersectionObserver` invece di GSAP: `docs/07` ammette "libreria motion equivalente", il linguaggio richiesto è fatto di reveal e disegno di path, e questa scelta evita una dipendenza e rende `prefers-reduced-motion` gestibile interamente in CSS. |
 | 2026-08-15 | Connessioni: layer SVG proprietario con anchor registrati via context e misure da `getBoundingClientRect`. Requisito di `docs/07` Fase 3: nessuna coordinata hardcoded, ricalcolo al resize. Aggiunto degrado ventaglio→catena sotto una certa larghezza del contenitore per `docs/06` §Responsive. |

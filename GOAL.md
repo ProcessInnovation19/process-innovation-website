@@ -14,7 +14,7 @@ Sito istituzionale navigabile, coerente con brand/A&P/HUD, implementato in codic
 
 Il goal è raggiunto **solo** quando:
 
-1. Tutte le sezioni previste dalla sitemap in `docs/05_SITE_ARCHITECTURE_AND_COPY.md` sono implementate (Home, Assistenza & Prevenzione, Cosa gestiamo, Soluzioni & Partner, Process & Innovation, Contatti — anche in single-page strutturata se il design lo consente).
+1. Tutte le sezioni previste dalla sitemap in `docs/05_SITE_ARCHITECTURE_AND_COPY.md` sono implementate (Home, Progetti & Sviluppo, Assistenza & Prevenzione, Soluzioni & Partner, Identità & Mission, Analisi & Contatti — anche in single-page strutturata se il design lo consente).
 2. Il sito è completamente navigabile (link/ancore/menu funzionanti).
 3. L’identità **HUD futuristica** è chiaramente percepibile (non template SaaS generico).
 4. Il sistema di **pannelli, nodi e linee di connessione** funziona come linguaggio UI (`docs/06`).

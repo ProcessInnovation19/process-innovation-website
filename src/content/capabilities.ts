@@ -1,5 +1,5 @@
 /**
- * Cosa gestiamo — moduli del sistema.
+ * Cosa gestiamo — moduli del sistema, resi dentro Assistenza & Prevenzione.
  * Fonte: docs/03_CAPABILITIES.md, docs/05_SITE_ARCHITECTURE_AND_COPY.md §"COSA GESTIAMO".
  *
  * Vincoli rispettati:

@@ -10,6 +10,8 @@ export const company = {
   body: "Process & Innovation unisce gestione IT, infrastruttura e innovazione con un approccio orientato ai processi. Prima comprendiamo come lavora l'azienda; poi scegliamo, integriamo e gestiamo la tecnologia necessaria a renderla più semplice, stabile e controllabile.",
   identity:
     "Process & Innovation è il brand con cui FL Solving System S.r.l. presenta servizi di gestione IT, tecnologie aziendali, innovazione e supporto ai processi. Nel servizio A&P siamo il referente unico della gestione tecnologica quotidiana dell'azienda.",
+  mission:
+    "Partiamo dal processo di lavoro del cliente. Poi scegliamo, integriamo e gestiamo la tecnologia che lo rende più stabile, semplice, sicuro e controllabile.",
 } as const;
 
 /** Le quattro promesse (docs/01 §"Promessa"). */

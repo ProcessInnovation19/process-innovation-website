@@ -91,16 +91,16 @@ src/
     default.tsx               # fallback di `children`: la mappa sotto le finestre
     @modal/                   # slot delle finestre di sezione
       default.tsx             # vuoto quando nessuna route è intercettata
+      (.)progetti-e-sviluppo/
       (.)assistenza-e-prevenzione/
-      (.)cosa-gestiamo/
       (.)soluzioni-e-partner/
-      (.)process-innovation/
-      (.)contatti/
+      (.)identita-e-mission/
+      (.)analisi-e-contatti/
+    progetti-e-sviluppo/
     assistenza-e-prevenzione/ # stessa sezione come pagina intera
-    cosa-gestiamo/
     soluzioni-e-partner/
-    process-innovation/
-    contatti/
+    identita-e-mission/
+    analisi-e-contatti/
     api/contact/route.ts      # ricezione del modulo di contatto
     globals.css               # token, geometria HUD, motion language
     icon.png                  # favicon (mark ufficiale)
@@ -119,7 +119,7 @@ src/
     layout/                   # footer, sfondo, fondo vivo della mappa, hero di sezione
     sections/                 # blocchi di contenuto riutilizzabili fra viste
   content/                    # copy, tipizzata, separata dai componenti
-    site.ts  aep.ts  capabilities.ts  partners.ts  company.ts  contact.ts
+    site.ts  aep.ts  presidio.ts  projects.ts  capabilities.ts  partners.ts  company.ts  contact.ts
   lib/                        # hook e utility (useInView, useReducedMotion, cn)
 public/
   brand/                      # logo copiati da brand/logo/

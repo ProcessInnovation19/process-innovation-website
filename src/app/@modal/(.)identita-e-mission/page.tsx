@@ -4,7 +4,7 @@ import { CompanyView } from "@/components/views/CompanyView";
 /** Apertura in finestra dalla mappa. Il link diretto rende la pagina intera. */
 export default function CompanyWindow() {
   return (
-    <SectionWindow code="04" label="Process & Innovation">
+    <SectionWindow code="04" label="Identità & Mission">
       <CompanyView inWindow />
     </SectionWindow>
   );

@@ -10,7 +10,8 @@ import { NextResponse } from "next/server";
  * un invio riuscito.
  */
 
-const REQUIRED_FIELDS = ["nome", "azienda", "email", "messaggio"] as const;
+const REQUIRED_FIELDS = ["tipo", "nome", "azienda", "email", "messaggio"] as const;
+const REQUEST_TYPES = ["aep", "progetto", "altro"] as const;
 
 type Payload = Record<string, unknown>;
 
@@ -37,8 +38,13 @@ export async function POST(request: Request) {
 
   const email = String(payload.email);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    return NextResponse.json({ ok: false, message: "L'indirizzo email non sembra valido." }, { status: 422 });
+  }
+
+  const tipo = String(payload.tipo);
+  if (!REQUEST_TYPES.includes(tipo as (typeof REQUEST_TYPES)[number])) {
     return NextResponse.json(
-      { ok: false, message: "L'indirizzo email non sembra valido." },
+      { ok: false, message: "Seleziona il tipo di richiesta." },
       { status: 422 },
     );
   }

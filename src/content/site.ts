@@ -60,39 +60,39 @@ export const mapNode: NavNode = {
  */
 export const sections: SectionNode[] = [
   {
+    href: "/progetti-e-sviluppo",
+    label: "Progetti & Sviluppo",
+    code: "01",
+    short: "PRJ",
+    descriptor:
+      "Progettazione e sviluppo a partire dal processo: sostenibilità a 360°, poi solo ciò che merita di esistere.",
+    highlights: [
+      "L'AI abbassa la soglia per iniziare, non quella della responsabilità.",
+      "Prima capiamo se il progetto è sostenibile; non eseguiamo una lista alla cieca.",
+      "Sviluppiamo ciò che regge al lavoro reale, e che poi può essere gestito.",
+    ],
+    visual: {
+      label: "Progetto",
+      caption: "Prima il processo. Poi ciò che merita di essere sviluppato.",
+      src: "/visuals/map-02-ambiente.png",
+    },
+  },
+  {
     href: "/assistenza-e-prevenzione",
     label: "Assistenza & Prevenzione",
-    code: "01",
+    code: "02",
     short: "A&P",
     descriptor:
-      "Analisi, presa in gestione, monitoraggio, manutenzione e intervento. Livelli di gestione rete.",
+      "Ambiente sotto gestione, moduli connessi, presidio tecnico e intervento su ciò che già conosciamo.",
     highlights: [
-      "Cinque fasi: analisi, presa in gestione, monitoraggio, intervento, evoluzione.",
-      "Quattro livelli di gestione rete, come profondità di controllo.",
+      "Cosa gestiamo: rete, dispositivi, dati, continuità e servizi digitali, come un unico ambiente.",
+      "Livelli di presidio: priorità e tempi di presa in carico, distinti dalla profondità di controllo sulla rete.",
       "Hardware del cliente oppure Hardware Integrativo A&P.",
     ],
     visual: {
       label: "Servizio",
       caption: "Rack e apparati di rete sotto gestione continuativa.",
       src: "/visuals/map-01-servizio.png",
-    },
-  },
-  {
-    href: "/cosa-gestiamo",
-    label: "Cosa gestiamo",
-    code: "02",
-    short: "GEST",
-    descriptor:
-      "Rete, PC & server, dati e backup, assistenza remota, continuità internet, servizi digitali.",
-    highlights: [
-      "Rete, PC & server, dati e backup come moduli di un unico ambiente.",
-      "Assistenza remota predisposta e continuità internet dove prevista.",
-      "Servizi digitali: posta, cloud, meeting, gestionali, VoIP.",
-    ],
-    visual: {
-      label: "Ambiente",
-      caption: "Macro tecnologica di apparati e postazioni censite.",
-      src: "/visuals/map-02-ambiente.png",
     },
   },
   {
@@ -113,11 +113,11 @@ export const sections: SectionNode[] = [
     },
   },
   {
-    href: "/process-innovation",
-    label: "Process & Innovation",
+    href: "/identita-e-mission",
+    label: "Identità & Mission",
     code: "04",
-    short: "P&I",
-    descriptor: "Approccio orientato ai processi: prima come lavora l'azienda, poi la tecnologia.",
+    short: "I&M",
+    descriptor: "Chi siamo e perché partiamo dal processo di lavoro, prima della tecnologia.",
     highlights: [
       "Prima comprendiamo come lavora l'azienda, poi scegliamo la tecnologia.",
       "Referente unico della gestione tecnologica quotidiana.",
@@ -130,19 +130,19 @@ export const sections: SectionNode[] = [
     },
   },
   {
-    href: "/contatti",
-    label: "Contatti",
+    href: "/analisi-e-contatti",
+    label: "Analisi & Contatti",
     code: "05",
-    short: "CONT",
-    descriptor: "Richiesta di una prima analisi di sedi, rete, dispositivi, servizi e criticità.",
+    short: "A&C",
+    descriptor: "Inizia con noi: una prima analisi di come lavori oggi. Non è il canale ticket.",
     highlights: [
-      "Breve analisi di sedi, rete, dispositivi, servizi e criticità.",
-      "Piano A&P costruito sul contesto reale dell'azienda.",
-      "Modulo con i soli dati necessari alla prima analisi.",
+      "Prima analisi di sedi, rete, dispositivi, servizi e criticità.",
+      "Oppure un progetto da capire, se è sostenibile e cosa merita di esistere.",
+      "Chi è già in presidio usa il canale operativo già concordato.",
     ],
     visual: {
-      label: "Contatto",
-      caption: "Avvio della presa in carico: mappatura dell'ambiente.",
+      label: "Avvio",
+      caption: "Il primo confronto: come lavorate oggi, cosa serve davvero.",
       src: "/visuals/map-05-contatto.png",
     },
   },

@@ -112,7 +112,8 @@ Le fasce sono indicative e nel modello contrattuale vengono identificate puntual
 - modularità e livelli crescenti;
 - rete, PC/server e servizi digitali come ecosistema unico;
 - possibilità di usare hardware del cliente oppure infrastruttura fornita e gestita da Process & Innovation;
-- standardizzazione e prevedibilità come vantaggi.
+- standardizzazione e prevedibilità come vantaggi;
+- i livelli di presidio tecnico come asse di priorità/presa in carico, distinto dai piani di gestione rete.
 
 ## Cosa deve evolvere
 

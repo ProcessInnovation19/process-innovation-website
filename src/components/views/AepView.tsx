@@ -6,6 +6,8 @@ import { HowItWorksSection } from "@/components/sections/HowItWorksSection";
 import { LevelsSection } from "@/components/sections/LevelsSection";
 import { ModelComparisonSection } from "@/components/sections/ModelComparisonSection";
 import { OutcomesSection } from "@/components/sections/OutcomesSection";
+import { PresidioSection } from "@/components/sections/PresidioSection";
+import { WhatWeManageSection } from "@/components/sections/WhatWeManageSection";
 import { aepIntro } from "@/content/aep";
 
 const PILLARS = [
@@ -25,7 +27,7 @@ export function AepView({ inWindow = false }: { inWindow?: boolean }) {
   return (
     <>
       <PageHero
-        code="01"
+        code="02"
         eyebrow="Assistenza & Prevenzione"
         title={aepIntro.title}
         intro={aepIntro.body}
@@ -54,7 +56,9 @@ export function AepView({ inWindow = false }: { inWindow?: boolean }) {
       />
 
       <ModelComparisonSection />
+      <WhatWeManageSection withCta={false} />
       <HowItWorksSection withCta={false} />
+      <PresidioSection />
       <LevelsSection />
       <OutcomesSection />
       <HardwareModesSection />

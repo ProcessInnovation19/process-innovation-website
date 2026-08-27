@@ -47,6 +47,8 @@ Process & Innovation non deve apparire come:
 - un rivenditore di prodotti di terzi;
 - una società di cybersecurity che promette rischio zero.
 
+La voce **Progetti & Sviluppo** non contraddice il punto sulla software house: il valore da comunicare è la progettazione sul processo e la verifica di sostenibilità, non l'esecuzione di capitolati.
+
 ## Esperienza digitale
 
 La nuova direzione non è più un sito parallax illustrato e non è una scena 3D.

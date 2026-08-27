@@ -10,10 +10,10 @@ Questi punti non bloccano la prima build, ma vanno risolti prima della pubblicaz
 
 ## Offerta A&P
 - decidere se mantenere i nomi dei quattro livelli attuali;
-- decidere se pubblicare prezzi (default attuale: no);
+- decidere se pubblicare i prezzi dei **piani di gestione rete** e degli altri moduli A&P (default attuale: no);
 - definire la nuova matrice livelli/funzionalità;
 - chiarire cosa è incluso e cosa è opzionale tra backup file, backup sistema, endpoint security e connettività di backup;
-- definire eventuali SLA comunicabili.
+- ~~definire eventuali SLA comunicabili~~ **risolto (2026-08-27):** i livelli di presidio tecnico, i tempi di presa in carico e i canoni di presidio sono pubblicabili; fonte = tabella ufficiale del committente. Restano fuori le tariffe puntuali degli interventi prioritari extra-orario, da definire in proposta.
 
 ## Hardware Integrativo
 - validare con consulente legale/fiscale la formulazione contrattuale definitiva;

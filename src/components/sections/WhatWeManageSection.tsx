@@ -64,7 +64,7 @@ export function WhatWeManageSection({ withCta = true }: { withCta?: boolean }) {
         </p>
 
         {withCta ? (
-          <CtaButton href="/cosa-gestiamo" variant="ghost">
+          <CtaButton href="/assistenza-e-prevenzione#cosa-gestiamo" variant="ghost">
             Vedi tutti i moduli gestiti
           </CtaButton>
         ) : null}

@@ -4,7 +4,10 @@
 
 Prima versione production-ready del sito, secondo la Definition of Done in `GOAL.md`.
 
-## Done this session (15 agosto 2026)
+## Done this session (27 agosto 2026)
+
+- Sitemap: Progetti & Sviluppo; A&P (con moduli e presidio); Soluzioni; Identità & Mission; Analisi & Contatti.
+- Redirect 301 `/cosa-gestiamo` → A&P, `/contatti` e `/ticket-e-contatti` → Analisi & Contatti, `/process-innovation` → Identità & Mission.
 
 - Scaffold frontend: Next.js 16 (App Router) + React 19 + TypeScript strict + Tailwind v4.
 - Design system HUD in `src/app/globals.css`: token brand da `brand/README.md`, geometria a angoli tagliati, motion language (boot / scan / status / connect / expand / focus), blocco `prefers-reduced-motion`.
@@ -27,7 +30,7 @@ Da fare prima della pubblicazione: passata visiva su `npm run dev` (in questa se
 - `src/app/` (layout, 6 route, globals.css, api/contact, sitemap, robots, icon)
 - `src/components/connections/` (`ConnectionField.tsx`, `geometry.ts`, `patterns.ts`)
 - `src/components/hud/`, `src/components/layout/`, `src/components/sections/`
-- `src/content/` (site, aep, capabilities, partners, company, contact)
+- `src/content/` (site, aep, presidio, projects, capabilities, partners, company, contact)
 - `src/lib/` (`useInView`, `useReducedMotion`, `cn`)
 - `README.md`, `PROGRESS.md`, `docs/ai/*`
 - `.npmrc`, `scripts/check.mjs`, `.claude/launch.json`

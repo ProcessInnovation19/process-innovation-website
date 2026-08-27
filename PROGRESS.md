@@ -44,11 +44,11 @@ Legenda: `[ ]` todo · `[~]` in corso · `[x]` fatto · `[!]` bloccato (serve um
 Il sito **non è una landing a scorrimento**: la home è la mappa e le sezioni si aprono in finestra.
 
 - [x] Home `/` = **mappa di sistema** (hero + briefing con le cinque sezioni)
-- [x] Assistenza & Prevenzione `/assistenza-e-prevenzione` — include modello a guasto vs A&P, come funziona, livelli, risultati, modalità hardware
-- [x] Cosa gestiamo `/cosa-gestiamo`
+- [x] Progetti & Sviluppo `/progetti-e-sviluppo`
+- [x] Assistenza & Prevenzione `/assistenza-e-prevenzione` — modello, moduli gestiti, presidio, livelli rete, hardware
 - [x] Soluzioni & Partner `/soluzioni-e-partner`
-- [x] Process & Innovation `/process-innovation`
-- [x] Contatti `/contatti` (form + route `/api/contact`)
+- [x] Identità & Mission `/identita-e-mission` (301 da `/process-innovation`)
+- [x] Analisi & Contatti `/analisi-e-contatti` (form + `/api/contact`; 301 da `/contatti` e `/ticket-e-contatti`)
 - [x] Ogni sezione apribile **in finestra** (route intercettate `@modal/(.)…`) e **come pagina intera** (URL diretto)
 - [x] `not-found`, `sitemap.xml`, `robots.txt`
 
@@ -242,7 +242,7 @@ Nessuno bloccante. I punti sotto restano aperti in `docs/08_OPEN_QUESTIONS.md` e
 |----|-------------|------------|------------------|
 | OQ-1 | Recapiti pubblici definitivi | decisione commerciale | `publicContacts` vuoto in `src/content/contact.ts`; la pagina mostra uno slot placeholder marcato `data-placeholder` |
 | OQ-2 | Destinazione del lead del form | decisione commerciale | `/api/contact` inoltra a `CONTACT_WEBHOOK_URL`; senza variabile risponde `503` con messaggio esplicito, non simula l'invio |
-| OQ-3 | Pubblicazione dei prezzi | decisione commerciale | nessun prezzo nel codice; i livelli mostrano solo la profondità di controllo |
+| OQ-3 | Pubblicazione dei prezzi | decisione commerciale | canoni di **presidio** pubblicati (tabella ufficiale 2026-08-27); prezzi dei **piani di gestione rete** e degli altri moduli A&P ancora assenti |
 | OQ-4 | Qualificazione giuridica dell'Hardware Integrativo | consulente legale/fiscale | descritto solo come modello operativo; nessun uso di noleggio/leasing/comodato |
 | OQ-5 | SKU/licenza Bitdefender effettiva | verifica commerciale | elencate solo le funzioni verificate in `docs/04`, con nota sui limiti; nessun EDR/MDR/XDR |
 | OQ-6 | Supervisione email AI | architettura + privacy | marcata `in evoluzione` tramite `StatusIndicator` |
@@ -259,7 +259,7 @@ Nessuno bloccante. I punti sotto restano aperti in `docs/08_OPEN_QUESTIONS.md` e
 
 | Data | Note |
 |------|------|
-| 2026-08-23 | Velo di avvio riportato al comportamento pre-rimozione (copertura dal primo paint, pagina sotto, poi uscita). Non si rianima più su remount. |
+| 2026-08-27 | Ordine mappa: Progetti → A&P → Soluzioni → Identità & Mission → Analisi & Contatti. Ticket tolti dal canale pubblico: chi è già in presidio usa il canale operativo. |
 | 2026-08-22 | Ripristinato il velo di avvio (copertura dal primo paint, poi pagina sotto, poi uscita). Linee della mappa di nuovo visibili; etichette visivo sopra il tratto, foto sotto. |
 | 2026-08-22 | Reveal immagine a 440 ms con uscita del fascio nel bordo basso; diagonali HUD rinforzate. Profilo Lighthouse: immagini WebP 29 KB @640 / 69 KB @1080, quindi il lag persistente era soprattutto compositing. Variabili di profondità confinate ai layer, derive sospese durante input e finestre, cache immagini 7 giorni. Follow-up verificato: reveal dopo decode, misure SVG deduplicate, varianti immagine 384/480 e logo corretto a 128 px; @390×844 0 animazioni continue e 0 overflow. |
 | 2026-08-21 | Bilancio GPU mobile: niente 3D/derive su compact e touch; svelamento mantenuto, visual via `next/image`. |

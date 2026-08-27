@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { ContactView } from "@/components/views/ContactView";
 
 export const metadata: Metadata = {
-  title: "Contatti",
+  title: "Analisi & Contatti",
   description:
-    "Partiamo da una breve analisi di sedi, dispositivi, rete, servizi e criticità per costruire un piano A&P coerente.",
+    "Inizia con noi: una prima analisi di come lavori oggi. Non è il canale ticket di chi è già in presidio.",
 };
 
 export default function ContactPage() {

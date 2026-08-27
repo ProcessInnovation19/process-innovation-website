@@ -9,7 +9,7 @@ Sito istituzionale di **Process & Innovation** (FL Solving System S.r.l.) centra
 ## Scope
 
 - In scope: sito marketing/istituzionale, contenuti A&P, direzione HUD futuristica, frontend maintainable.
-- Out of scope (per il prodotto sito): apparire come riparazioni a chiamata, negozio PC, software house generica, cybersecurity “rischio zero”.
+- Out of scope (per il prodotto sito): apparire come riparazioni a chiamata, negozio PC, software house generica, cybersecurity “rischio zero”. La voce Progetti & Sviluppo è progettazione sul processo, non una fabbrica di software.
 - `docs/09_CURRENT_AP_REFERENCE.md` = baseline servizio attuale, **non** copy da pubblicare invariato.
 
 ## Stack (implementato)

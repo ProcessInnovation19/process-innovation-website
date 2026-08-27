@@ -69,7 +69,7 @@ export function ContactForm() {
     <form onSubmit={handleSubmit} noValidate={false} className="hud-panel">
       <div className="hud-panel__head">
         <SystemLabel tone="active">FORM.01</SystemLabel>
-        <SystemLabel>Richiesta di analisi</SystemLabel>
+        <SystemLabel>Prima analisi</SystemLabel>
         <span className="ml-auto">
           <StatusIndicator
             status={state.kind === "sent" ? "managed" : "optional"}
@@ -80,39 +80,67 @@ export function ContactForm() {
 
       <div className="grid gap-5 p-5 md:grid-cols-2 md:p-6">
         {contactFields.map((field) => {
-          const isWide = field.type === "textarea";
+          const isWide = field.type === "textarea" || field.type === "radio";
           return (
             <div key={field.name} className={cn("flex flex-col gap-2", isWide && "md:col-span-2")}>
-              <label
-                htmlFor={`contact-${field.name}`}
-                className="font-mono text-[0.6875rem] tracking-[0.14em] text-hud-text-mute uppercase"
-              >
-                {field.label}
-                {field.required ? (
-                  <span className="text-hud-accent"> *</span>
-                ) : null}
-              </label>
-
-              {field.type === "textarea" ? (
-                <textarea
-                  id={`contact-${field.name}`}
-                  name={field.name}
-                  required={field.required}
-                  rows={5}
-                  placeholder={field.placeholder}
-                  className={cn(FIELD_CLASSES, "resize-y")}
-                />
+              {field.type === "radio" && field.options ? (
+                <fieldset>
+                  <legend className="font-mono text-[0.6875rem] tracking-[0.14em] text-hud-text-mute uppercase">
+                    {field.label}
+                    {field.required ? <span className="text-hud-accent"> *</span> : null}
+                  </legend>
+                  <div className="mt-2 grid gap-2 sm:grid-cols-2">
+                    {field.options.map((option) => (
+                      <label
+                        key={option.value}
+                        className="flex min-h-11 cursor-pointer items-center gap-3 border border-hud-line-strong/70 bg-hud-bg-raised/80 px-3.5 py-2.5 text-sm text-hud-text transition-colors duration-[var(--dur-2)] has-[:checked]:border-hud-accent has-[:checked]:bg-hud-accent/10"
+                      >
+                        <input
+                          type="radio"
+                          name={field.name}
+                          value={option.value}
+                          required={field.required}
+                          className="accent-[var(--color-hud-accent)]"
+                        />
+                        {option.label}
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
               ) : (
-                <input
-                  id={`contact-${field.name}`}
-                  name={field.name}
-                  type={field.type}
-                  required={field.required}
-                  min={field.type === "number" ? 0 : undefined}
-                  autoComplete={field.autoComplete}
-                  placeholder={field.placeholder}
-                  className={FIELD_CLASSES}
-                />
+                <>
+                  <label
+                    htmlFor={`contact-${field.name}`}
+                    className="font-mono text-[0.6875rem] tracking-[0.14em] text-hud-text-mute uppercase"
+                  >
+                    {field.label}
+                    {field.required ? (
+                      <span className="text-hud-accent"> *</span>
+                    ) : null}
+                  </label>
+
+                  {field.type === "textarea" ? (
+                    <textarea
+                      id={`contact-${field.name}`}
+                      name={field.name}
+                      required={field.required}
+                      rows={5}
+                      placeholder={field.placeholder}
+                      className={cn(FIELD_CLASSES, "resize-y")}
+                    />
+                  ) : (
+                    <input
+                      id={`contact-${field.name}`}
+                      name={field.name}
+                      type={field.type === "radio" ? "text" : field.type}
+                      required={field.required}
+                      min={field.type === "number" ? 0 : undefined}
+                      autoComplete={field.autoComplete}
+                      placeholder={field.placeholder}
+                      className={FIELD_CLASSES}
+                    />
+                  )}
+                </>
               )}
             </div>
           );
@@ -137,10 +165,10 @@ export function ContactForm() {
             )}
           >
             {state.kind === "sent"
-              ? "Richiesta ricevuta. Ti ricontattiamo per fissare la prima analisi."
+              ? "Richiesta ricevuta. Ti ricontattiamo per la prima analisi."
               : state.kind === "error"
                 ? state.message
-                : "I dati servono solo a preparare la prima analisi dell'ambiente."}
+                : "I dati servono solo a preparare il primo confronto: come lavorate oggi, cosa serve davvero."}
           </p>
         </div>
       </div>

@@ -2,7 +2,7 @@
 
 | Date | Change |
 |------|--------|
-| 2026-08-23 | Velo di boot ripristinato come prima della rimozione (onde + scansione + «Avvio sistema», copertura dal primo paint). Non rianima più dopo Strict Mode / remount: il markup è di React e un flag impedisce il replay. |
+| 2026-08-27 | Ordine mappa: Progetti → A&P → Soluzioni → Identità & Mission → Analisi & Contatti. Il canale pubblico è «inizia con noi», non i ticket. |
 | 2026-08-22 | Fluidità HUD: variabili di profondità confinate ai layer che le usano, inseguimento puntatore più breve, derive autonome in pausa durante interazione e finestre, misure SVG riunite/deduplicate, reveal avviato dopo decode; cache WebP a 7 giorni, varianti mobile 384/480 e `sizes` corretti per il logo. Reveal portato a 440 ms con fascio che esce nel bordo basso; diagonali dei pannelli rese leggibili. |
 | 2026-08-21 | Mappa: timeout di sicurezza sullo svelamento (niente clip chiuso se `onLoad` non arriva) e bordo interno visibile sulle foto. |
 | 2026-08-21 | Mappa: lo svelamento alto→basso resta anche su mobile; il bilancio GPU toglie solo 3D e derive. |

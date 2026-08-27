@@ -12,7 +12,7 @@ export const hero = {
   subheadline:
     "Rete, PC, server, backup, sicurezza e servizi digitali sotto una gestione continuativa. Preveniamo ciò che possiamo, controlliamo l'infrastruttura nel tempo e, quando serve, interveniamo su un ambiente che conosciamo già.",
   primaryCta: { label: "Scopri Assistenza & Prevenzione", href: "/assistenza-e-prevenzione" },
-  secondaryCta: { label: "Parliamo della tua infrastruttura", href: "/contatti" },
+  secondaryCta: { label: "Parliamo della tua infrastruttura", href: "/analisi-e-contatti" },
 } as const;
 
 /** Blocco concettuale: modello a guasto vs A&P. */
@@ -149,7 +149,7 @@ export const networkLevels = [
 ] as const;
 
 export const levelsNote =
-  "I livelli si scelgono in funzione di sedi, dispositivi, utenti e continuità richiesta. La matrice di dettaglio e le condizioni economiche vengono definite in fase di proposta.";
+  "I livelli di gestione rete rispondono a una domanda diversa dal presidio: quanto è profondo il controllo sull'infrastruttura, non con quale priorità viene presa in carico una richiesta. Si scelgono in funzione di sedi, dispositivi, utenti e continuità. La matrice di dettaglio e le condizioni economiche dei piani rete vengono definite in fase di proposta.";
 
 /** Due modalità hardware (docs/02 §"Due modalità per l'hardware", docs/05). */
 export const hardwareModes = {
