@@ -19,10 +19,10 @@ A task is not done only because code compiles.
 **For every user-triggered write or external side effect:**
 
 - Validate and normalize input server-side; mirror safe constraints in the UI
-- Prevent repeated activation while pending and expose an accessible loading state
+- In the UI, prevent repeat activation of the same pending submission and expose its loading state. Allow independent operations to proceed.
 - Show an explicit success or error outcome; never leave the user guessing
 - Use server-side idempotency or a suitable uniqueness invariant when retries could create duplicates or repeat side effects
-- Verify loading, success, validation error, server error, and rapid double-submit behavior
+- For interactive writes, verify loading, success and error states. When a retry could repeat a side effect, submit the same operation twice rapidly and verify a single effect.
 
 **For every navigation or asynchronous read:**
 
@@ -30,7 +30,7 @@ A task is not done only because code compiles.
 - Preserve context with an appropriate skeleton, progress indicator, or pending label
 - Communicate loading state accessibly (`aria-live`, `aria-busy`, or equivalent semantics)
 - Avoid blank screens, stale controls that look idle, and repeated activation caused by missing feedback
-- Verify slow-network behavior on both primary user and operator/admin flows
+- Verify slow-network behavior on affected flows present in this project, including operator or admin flows where they exist.
 
 **Prefer:**
 
