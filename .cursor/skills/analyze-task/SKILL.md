@@ -5,6 +5,8 @@ description: Break down tasks by identifying goal, affected areas, risks, and do
 
 # Analyze Task
 
+For product discovery, design alternatives or a substantial change, use the `pi-design` skill in the project's `.agents/skills/` directory.
+
 **Checklist:**
 
 1. Identify goal

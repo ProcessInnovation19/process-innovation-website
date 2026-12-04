@@ -9,6 +9,8 @@ alwaysApply: true
 
 ## Agent MUST
 
+- As the main chat, launch a native worker for a useful, independently checkable subtask as soon as one is available. Follow the delegation rules in the root `AGENTS.md`.
+
 - Run CLI commands, scripts, tests, validations, and file operations **itself** via available tools (shell, MCP, project CLIs).
 - Execute the full workflow end-to-end: inspect → change → verify → document.
 - Report **what was executed** and **results** (pass/fail, key output).

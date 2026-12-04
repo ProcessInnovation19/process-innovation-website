@@ -16,6 +16,22 @@ A task is not done only because code compiles.
 - Documentation updated if behavior changed
 - Git state clean and logically commit-ready
 
+**For every user-triggered write or external side effect:**
+
+- Validate and normalize input server-side; mirror safe constraints in the UI
+- Prevent repeated activation while pending and expose an accessible loading state
+- Show an explicit success or error outcome; never leave the user guessing
+- Use server-side idempotency or a suitable uniqueness invariant when retries could create duplicates or repeat side effects
+- Verify loading, success, validation error, server error, and rapid double-submit behavior
+
+**For every navigation or asynchronous read:**
+
+- Acknowledge the interaction immediately when the result can take noticeable time
+- Preserve context with an appropriate skeleton, progress indicator, or pending label
+- Communicate loading state accessibly (`aria-live`, `aria-busy`, or equivalent semantics)
+- Avoid blank screens, stale controls that look idle, and repeated activation caused by missing feedback
+- Verify slow-network behavior on both primary user and operator/admin flows
+
 **Prefer:**
 
 - Unit tests for local logic
