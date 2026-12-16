@@ -259,6 +259,7 @@ Nessuno bloccante. I punti sotto restano aperti in `docs/08_OPEN_QUESTIONS.md` e
 
 | Data | Note |
 |------|------|
+| 2026-12-16 | Aggiornati i contenuti del preventivatore HWP e del PDF nella preview `develop`. |
 | 2026-12-16 | Preventivatore HWP su `/preventivatore-hwp`, riservato alla preview Vercel autenticata di `develop`. L'HTML viene distribuito come asset cifrato lato server. |
 | 2026-08-27 | Ordine mappa: Progetti → A&P → Soluzioni → Identità & Mission → Analisi & Contatti. Ticket tolti dal canale pubblico: chi è già in presidio usa il canale operativo. |
 | 2026-08-22 | Ripristinato il velo di avvio (copertura dal primo paint, poi pagina sotto, poi uscita). Linee della mappa di nuovo visibili; etichette visivo sopra il tratto, foto sotto. |
