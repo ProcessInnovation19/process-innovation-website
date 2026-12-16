@@ -2,6 +2,9 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  outputFileTracingIncludes: {
+    "/preventivatore-hwp": ["src/server/preventivatore-hwp.bin"],
+  },
   images: {
     /*
      * I PNG sorgente restano lossless, mentre Next/Image consegna varianti

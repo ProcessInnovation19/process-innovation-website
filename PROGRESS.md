@@ -259,6 +259,7 @@ Nessuno bloccante. I punti sotto restano aperti in `docs/08_OPEN_QUESTIONS.md` e
 
 | Data | Note |
 |------|------|
+| 2026-12-16 | Preventivatore HWP su `/preventivatore-hwp`, riservato alla preview Vercel autenticata di `develop`. L'HTML viene distribuito come asset cifrato lato server. |
 | 2026-08-27 | Ordine mappa: Progetti → A&P → Soluzioni → Identità & Mission → Analisi & Contatti. Ticket tolti dal canale pubblico: chi è già in presidio usa il canale operativo. |
 | 2026-08-22 | Ripristinato il velo di avvio (copertura dal primo paint, poi pagina sotto, poi uscita). Linee della mappa di nuovo visibili; etichette visivo sopra il tratto, foto sotto. |
 | 2026-08-22 | Reveal immagine a 440 ms con uscita del fascio nel bordo basso; diagonali HUD rinforzate. Profilo Lighthouse: immagini WebP 29 KB @640 / 69 KB @1080, quindi il lag persistente era soprattutto compositing. Variabili di profondità confinate ai layer, derive sospese durante input e finestre, cache immagini 7 giorni. Follow-up verificato: reveal dopo decode, misure SVG deduplicate, varianti immagine 384/480 e logo corretto a 128 px; @390×844 0 animazioni continue e 0 overflow. |
@@ -267,3 +268,7 @@ Nessuno bloccante. I punti sotto restano aperti in `docs/08_OPEN_QUESTIONS.md` e
 | 2026-08-20 | Allineato lo scroll della mappa al compositor: niente transizione CSS sulle variabili di profondità, pause delle derive, rimosso blur sui piani in movimento. |
 | 2026-08-15 | Creati GOAL/PROGRESS; logo copiati in `brand/logo/`; ordine lettura docs confermato 00→09+99. Frontend non ancora scaffoldato. |
 | 2026-08-15 | Prima build production-ready: scaffold Next.js 16 + TS + Tailwind v4, design system HUD, layer di connessione SVG, 6 route della sitemap, form + route API, QA completa (tabella sopra) e 8 difetti corretti. |
+
+## Aggiornamento del preventivatore HWP
+
+Genera una nuova chiave casuale da 32 byte e passala in Base64 a `scripts/pack-hwp-quote.mjs` solo nell'ambiente del processo, insieme al percorso del file HTML come argomento. Registra la stessa chiave come segreto `HWP_QUOTE_KEY` in Vercel esclusivamente per Preview → `develop`. Carica in Git l'asset `.bin` generato e verifica l'accesso autenticato sulla preview del nuovo commit.
