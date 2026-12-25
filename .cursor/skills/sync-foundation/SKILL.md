@@ -14,7 +14,7 @@ pnpm foundation:sync -- "<project-path>"
 pnpm foundation:doctor -- "<project-path>"
 ```
 
-If the user already installed the PI Foundry plugin, add `--plugin` so method skills and core rules are not copied again. Existing copies are left in place. `--copy-method` turns copying back on.
+If the user already installed the PI Foundry plugin, add `--plugin` so method skills and core rules are not copied again. Existing copies are left in place. Use `--copy-method` (PowerShell `-CopyMethod`) when explicitly refreshing the tracked project copies.
 
 Windows PowerShell equivalent (same result):
 

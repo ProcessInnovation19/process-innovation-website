@@ -15,5 +15,5 @@ For significant software work, including resuming or revising it, the supervisor
 4. Identify docs to read/update
 5. Propose smallest safe path
 6. For unfamiliar APIs or libraries, use `research-before-code` when installed. Otherwise check the official documentation for the version in use before coding.
-7. Map requirements to ordered increments and verification methods in the active plan
+7. For significant work, map requirements to increments and checks in the active plan in `PROGRESS.md`. For a small edit, record the intended result and its check.
 8. Prefer Ponytail ladder: reuse / stdlib / existing deps before new code

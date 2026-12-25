@@ -40,6 +40,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+For significant work on this site, open or create one active plan in `PROGRESS.md` before using `pi-clarify`. Track its checks against `GOAL.md`. Keep unresolved criteria visible and try a different approach if retries stall. Document any human blocker. On verified completion, clear the active pointer and retain the evidence. A design review alone leaves implementation and runtime checks open.
+
 <!-- pi-foundry:workers:start -->
 ## Worker delegation
 
