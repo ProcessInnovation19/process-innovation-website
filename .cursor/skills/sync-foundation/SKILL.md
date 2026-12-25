@@ -14,22 +14,25 @@ pnpm foundation:sync -- "<project-path>"
 pnpm foundation:doctor -- "<project-path>"
 ```
 
+If the user already installed the PI Foundry plugin, add `--plugin` so method skills and core rules are not copied again. Existing copies are left in place. Use `--copy-method` (PowerShell `-CopyMethod`) when explicitly refreshing the tracked project copies.
+
 Windows PowerShell equivalent (same result):
 
 ```powershell
 .\scripts\sync-foundation.ps1 -TargetPath "<project-path>"
+# plugin already installed:
+.\scripts\sync-foundation.ps1 -TargetPath "<project-path>" -Plugin
 ```
 
 ## Source path
 
-Default source: `<foundry-repo>/foundation`  
-Example: `C:\Users\Fabrizio Naimoli\Projects\agentic-project-foundry\foundation`
+Default source: `<foundry-repo>/foundation`
 
 ## Checklist (if applying manually)
 
 1. Update `.cursor/rules/core/*` from foundation (include `04-autonomous-execution`, `06-minimal-change-ponytail`, `07-structured-delivery-superpowers`)
 2. Import missing `.cursor/agents/*`
-3. Import/update `.cursor/skills/*` including ECC-adapted skills from `foundation/skills/_imported/`
+3. Import/update method skills from `foundation/skills/` (the canonical copy; `_imported/` is provenance and must not replace it) and the install skills that remain in `foundation/.cursor/skills/`
 4. Update `.githooks/*` if project has no local customization
 5. **Never overwrite** `.cursor/rules/project/*` or substantive `docs/ai/*` without confirmation
 6. Write/refresh `FOUNDATION_VERSION` stamp

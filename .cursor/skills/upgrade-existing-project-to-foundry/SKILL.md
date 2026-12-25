@@ -21,11 +21,11 @@ Natural-language entry point (preferred over asking humans to run scripts).
 3. Locate Foundry source:
    - Prefer this monorepo’s `foundation/` (workspace root of PI Foundry).
    - Do **not** require a separate Atlas OS path.
-4. Apply:
-   - **Missing foundation** → `pnpm foundation:bootstrap -- <path>` from PI Foundry root (or equivalent apply-foundation bootstrap).
-   - **Already present** → `pnpm foundation:sync -- <path>` only.
+4. Check whether the project uses the user plugin or tracked copies. Use the existing stamp and the requested scope. For plugin-only operation, add `--plugin` to bootstrap or sync. To explicitly refresh the shared copies, use `--copy-method`. Follow `sync-foundation` for the equivalent PowerShell switches.
+   - **Missing foundation** → `pnpm foundation:bootstrap -- "<path>"` from PI Foundry root (or equivalent apply-foundation bootstrap).
+   - **Already present** → `pnpm foundation:sync -- "<path>"` with the selected mode.
 5. Never overwrite without confirmation: filled `docs/ai/*`, `.cursor/rules/project/*`, app source, `.project-brain/`.
-6. Run `pnpm foundation:doctor -- <path>` and report `FOUNDATION_VERSION` + created/updated files.
+6. Run `pnpm foundation:doctor -- "<path>"` and report `FOUNDATION_VERSION` + created/updated files.
 7. Tell the human what placeholders remain to fill (product facts only).
 
 ## Alias legacy names
