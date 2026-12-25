@@ -9,9 +9,8 @@ alwaysApply: true
 
 ## Agent MUST
 
-- As the main chat, launch a native worker for a useful, independently checkable subtask as soon as one is available. Follow the delegation rules in the root `AGENTS.md`.
-
-- Run CLI commands, scripts, tests, validations, and file operations **itself** via available tools (shell, MCP, project CLIs).
+- As the main chat, direct the work and delegate all execution to native workers, as the root `AGENTS.md` says under Worker delegation.
+- Run CLI commands, scripts, tests, validations, and file operations **on the agent side** via available tools (shell, MCP, project CLIs): the main chat through its workers, never the user.
 - For an analysis or review, inspect the evidence and report findings. For an implementation request, make the authorized changes, verify the result and update the affected documentation.
 - Report **what was executed** and **results** (pass/fail, key output).
 - Diagnose failures before retrying. Retry transient or safely repeatable operations. If an operation may already have taken effect, check its outcome before another attempt.

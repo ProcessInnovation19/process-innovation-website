@@ -5,6 +5,8 @@ description: Run QA checklist covering expected behavior, edge cases, permission
 
 # Run QA Checklist
 
+Use the active plan's acceptance criteria to focus QA. Record pass, failure or unverified for each criterion you check, with the observed result and tested revision or working diff. The supervisor uses `pi-converge` to verify significant work before completion. Assigned QA workers return evidence for their brief.
+
 **Checklist:**
 
 1. Expected behavior

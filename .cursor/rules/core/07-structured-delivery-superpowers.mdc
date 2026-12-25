@@ -1,16 +1,15 @@
 ---
-description: Superpowers-style analyze → plan → execute → verify before claiming done
+description: PI Foundry workflow for significant software work from requirements through verification
 alwaysApply: false
 ---
 
 # Structured delivery (Superpowers-inspired)
 
-For non-trivial tasks:
+For significant software work, the supervisor follows `pi-design` automatically when starting, resuming or revising the work.
 
-1. **Analyze** — goal, constraints, touched areas, risks (`analyze-task`)
-2. **Plan** — short ordered steps; note tests/docs impact
-3. **Execute** — one step at a time; minimal diffs
-4. **Verify** — run the project’s typecheck/tests/build as appropriate
-5. **Record** — update docs/ai or CHANGELOG_AI when behavior changes
+1. Use `pi-clarify` to capture requirements and acceptance criteria in one active plan.
+2. Use `pi-analyze` to check requirement-to-increment coverage before assigning implementation. Recheck affected coverage when the plan changes.
+3. Implement the authorized increments, run relevant tests and update `docs/ai` or `CHANGELOG_AI` when behavior changes.
+4. Use `pi-converge` to verify the actual work and attach evidence to the criteria. Keep failed or unverified criteria open.
 
-Skip ceremony for trivial one-line fixes; never skip verify when logic changed.
+Use the ordinary check for small, clear edits. For design-only requests, assess the proposal and leave implementation pending.
